@@ -76,7 +76,7 @@ A train schedule must be created for trains to appear. Hours listed on the sched
    * Since `Shuffle trains` was deselected, the train corresponding to each departure is also listed.
    * The current in-game time is shown on the top right.
 
-A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride, your first railway is complete!
+A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
 
 ## Notes
 * Trains will momentarily stop at each platform. This is normal.
