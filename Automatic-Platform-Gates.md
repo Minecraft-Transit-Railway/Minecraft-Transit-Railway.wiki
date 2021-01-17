@@ -2,7 +2,7 @@ Automatic platform gates are half-height doors that prevent passengers from tres
 
 # Obtaining
 
-# Breaking
+## Breaking
 
 Automatic platform gates require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to be mined, in which case it drops itself. When mined without a pickaxe, it drops nothing. It has a [hardness](https://minecraft.gamepedia.com/Breaking#Blocks_by_hardness) of 2.
 
