@@ -22,7 +22,11 @@ Each platform in the world can be configured to spawn trains that run on a selec
 
 ### Schedule Configuration
 
-The sliders on the left half of the screen are used to define train frequencies according to the [game time](https://minecraft.gamepedia.com/Daylight_cycle).
+The sliders on the left half of the screen are used to define train frequencies according to the [game time](https://minecraft.gamepedia.com/Daylight_cycle). Each slider corresponds to one hour of in-game time, and the sliders control how many trains spawn within that hour. The number to the right in brackets indicate the corresponding train frequency in real-life seconds.
+
+Routes and trains to be spawned are selected on the right half of the screen. The `Add Route` button will bring up a selection menu for currently defined routes from the [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard), and the `Add Train` button will bring up a selection menu for currently available trains.
+
+When the train schedule is generated, the selected routes and trains will be assigned to each schedule entry. If `Shuffle Routes` is selected, the routes will be randomly assigned to each schedule entry. If `Shuffle Trains` is selected, the trains will be randomly assigned to each schedule entry.
 
 ### Changing the Platform Number
 
@@ -33,3 +37,9 @@ Generally, platforms in a station are numbered to reduce confusion for passenger
 Right click the platform rail (without holding the brush or platform rail) to view the schedule for the particular platform. If it is blank, that means no trains will spawn.
 
 The current in-game time is shown on the top right of the screen.
+
+## Important Note About Train Length
+
+The number of train cars that will spawn is dependent on the length of the platform. If the length of the platform is shorter than the length of at least one car of a train, the train will not spawn.
+
+It is highly recommended to make all platform lengths on a route the same length. If subsequent platforms on a route are shorter than the first platform on the same route, the trains might move unexpectedly.
