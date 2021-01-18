@@ -14,7 +14,7 @@ Rails can be mined with anything, but [pickaxes](https://minecraft.gamepedia.com
 
 # Usage
 
-When placed, the platform rail defines a platform in the world. They can be seen in through the [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard) as bright white tiles. A train route can also be created through the dashboard.
+When placed, the platform rail defines a platform in the world. They can be seen in through the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) as bright white tiles. A train route can also be created through the dashboard.
 
 ## Platform Configuration
 
@@ -24,7 +24,7 @@ Each platform in the world can be configured to spawn [trains](https://github.co
 
 The sliders on the left half of the screen are used to define [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) frequencies according to the [game time](https://minecraft.gamepedia.com/Daylight_cycle). Each slider corresponds to one hour of in-game time, and the sliders control how many trains spawn within that hour. The number to the right in brackets indicate the corresponding train frequency in real-life seconds.
 
-Routes and trains to be spawned are selected on the right half of the screen. The `Add Route` button will bring up a selection menu for currently defined routes from the [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard), and the `Add Train` button will bring up a selection menu for currently available trains.
+Routes and trains to be spawned are selected on the right half of the screen. The `Add Route` button will bring up a selection menu for currently defined routes from the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard), and the `Add Train` button will bring up a selection menu for currently available trains.
 
 When the train schedule is generated, the selected routes and trains will be assigned to each schedule entry. If `Shuffle Routes` is selected, the routes will be randomly assigned to each schedule entry. If `Shuffle Trains` is selected, the trains will be randomly assigned to each schedule entry.
 
