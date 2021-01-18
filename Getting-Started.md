@@ -4,7 +4,7 @@ The 3.0 release of _Minecraft Transit Railway_ has reimagined the concept of Min
 
 # What's New
 
-The [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard) item is the central part of the mod. Stations and routes can be added, moved, and deleted, and [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) everywhere in the world can be tracked.
+The [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item is the central part of the mod. Stations and routes can be added, moved, and deleted, and [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) everywhere in the world can be tracked.
 
 Trains are no longer entities or "retextured minecarts". Instead, they are part of the world data, with each train's position simulated on every server tick. This avoids a lot of unnecessary entity position, velocity, and collision calculations, and can move trains even outside of currently loaded chunks. Entities are only spawned when a player is close to a train and removed again when the player moves away. This also means that train-spawning items no longer exist, as trains now run according to user-created schedules.
 
@@ -25,7 +25,7 @@ Congratulations! The building portion of your very first railway network is comp
 
 A station is a rectangular area marked in the world. Each station should completely cover one or more platforms.
 
-1. Obtain the [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard) item and right click to open it.
+1. Obtain the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item and right click to open it.
    * The menu on the left has three tabs: `Stations`, `Routes`, and `Trains`.
       * The _Stations_ tab is selected by default.
    * The map on the right shows the current world.
@@ -49,14 +49,14 @@ The two stations should now be visible on the map.
 
 A route is simply a list of platforms (not stations). Trains assigned to a route will attempt to find a path to visit all the platforms. At the end of the route, the trains will be removed.
 
-1. Inside the dashboard, click on the `Routes` tab.
+1. Inside the railway dashboard, click on the `Routes` tab.
 1. Click on the button at the bottom called `Add Route`.
 1. The map is now in edit mode. Click on the first platform (in white) on the map. It should show up under the `Routes` tab on the left.
 1. Click on the second platform on the map. There should now be two entries under the `Routes` tab on the left.
 1. Type in a name for the new route.
 1. Click `Done` when finished.
 
-The route is now complete! Hit `Esc` on the keyboard to exit out of the dashboard.
+The route is now complete! Hit `Esc` on the keyboard to exit out of the railway dashboard.
 
 ## Schedules
 
