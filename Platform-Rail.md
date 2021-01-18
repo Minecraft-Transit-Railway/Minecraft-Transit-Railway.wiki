@@ -26,7 +26,7 @@ The sliders on the left half of the screen are used to define train frequencies 
 
 ### Changing the Platform Number
 
-Generally, platforms in a station are numbered to reduce confusion for passengers. Although uncommon in the real world, letters or even words can be used as a platform "number".
+Generally, platforms in a station are numbered to reduce confusion for passengers. Although uncommon in the real world, letters or even words can be used as a platform "number". In the platform configuration screen, there is a field called `Platform Number`. Numbers, letters, or even words can be entered there.
 
 ## Viewing the Schedule
 
