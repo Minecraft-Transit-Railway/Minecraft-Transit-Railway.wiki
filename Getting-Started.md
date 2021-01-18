@@ -68,12 +68,12 @@ A [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) sc
 1. Hover over the route that was just created and click on the `+` button. The route should now appear under the `Routes` section.
 1. Under the `Trains` section, click on `Add Train`.
 1. Hover over `Minecart` and click on the `+` button. The `Minecart` should now appear under  the `Trains` section.
-1. Untick `Shuffle routes` and `Shuffle trains`.
+1. Untick `Shuffle Routes` and `Shuffle Trains`.
 1. Hit `Esc` on the keyboard to exit out of the menu.
 1. Without holding the brush item (or the platform rail), right click on the platform again.
    * The train schedule should now show all the departures from the current platform.
-   * Since `Shuffle routes` was deselected, the route corresponding to each departure is also listed.
-   * Since `Shuffle trains` was deselected, the train corresponding to each departure is also listed.
+   * Since `Shuffle Routes` was deselected, the route corresponding to each departure is also listed.
+   * Since `Shuffle Trains` was deselected, the train corresponding to each departure is also listed.
    * The current in-game time is shown on the top right.
 
 A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
