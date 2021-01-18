@@ -1,6 +1,6 @@
 Platform screen doors are two-block high doors that prevent passengers from trespassing onto the railway tracks. They are typically used in underground stations, because [automatic platform gates](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Automatic-Platform-Gates) are used instead for above-ground stations.
 
-The top section (the white part) shows the route information and destinations of approaching trains for the platform. It is automatically added when the doors are placed into the world. It has a [light level](https://minecraft.gamepedia.com/Light) of 15.
+The top section (the white part) shows the route information and destinations of approaching [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) for the platform. It is automatically added when the doors are placed into the world. It has a [light level](https://minecraft.gamepedia.com/Light) of 15.
 
 # Obtaining
 
@@ -21,7 +21,7 @@ Platform screen doors require a [pickaxe](https://minecraft.gamepedia.com/Pickax
 
 There are three different types of platform screen doors.
 
-* "Door": These will open when a train is at the platform, allowing passengers to walk through to board the train. When the doors are closed, passengers are unable to pass.
+* "Door": These will open when a [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) is at the platform, allowing passengers to walk through to board the train. When the doors are closed, passengers are unable to pass.
 * "Glass": Similar to glass panes, they are transparent and act as a barrier to prevent passengers to walk through. They do not open.
 * "Glass End": These are very similar to the "glass" type but are used on the ends of the platform.
 
@@ -31,13 +31,13 @@ The different types of platform screen doors can be obtained by cycling through 
 
 When first placed, the "glass" and "glass end" sections of the platform screen doors are only one block wide. If multiple "glass" or "glass end" sections are next to each other, they can be visually joined together to form a larger window. This can be done by right clicking on the "glass" or "glass end" sections with a brush after they have been placed.
 
-Furthermore, the route map of trains passing through the station will only show up above the platform screen doors if two or more "glass" sections are joined together.
+Furthermore, the route map of [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) passing through the station will only show up above the platform screen doors if two or more "glass" sections are joined together.
 
 ### Route Direction Arrows
 
 There is an arrow, a circle, and text above the "door" section of the platform screen doors.
 
-The arrow indicates the direction of travel of incoming trains and can be reconfigured by right clicking the top section (the white part) above the doors.
+The arrow indicates the direction of travel of incoming [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) and can be reconfigured by right clicking the top section (the white part) above the doors.
 
 The circle consists of the colours of routes that enter the platform. In the centre of the circle, the platform number is shown. Refer to the [platform rail](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Platform-Rail) for directions on how to change the platform number.
 
