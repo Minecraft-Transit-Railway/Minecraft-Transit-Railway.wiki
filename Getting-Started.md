@@ -4,7 +4,7 @@ The 3.0 release of _Minecraft Transit Railway_ has reimagined the concept of Min
 
 # What's New
 
-The dashboard item is the central part of the mod. Stations and routes can be added, moved, and deleted, and trains everywhere in the world can be tracked.
+The [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard) item is the central part of the mod. Stations and routes can be added, moved, and deleted, and [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) everywhere in the world can be tracked.
 
 Trains are no longer entities or "retextured minecarts". Instead, they are part of the world data, with each train's position simulated on every server tick. This avoids a lot of unnecessary entity position, velocity, and collision calculations, and can move trains even outside of currently loaded chunks. Entities are only spawned when a player is close to a train and removed again when the player moves away. This also means that train-spawning items no longer exist, as trains now run according to user-created schedules.
 
@@ -14,7 +14,7 @@ Trains are no longer entities or "retextured minecarts". Instead, they are part 
 
 A platform is a section of track where trains can spawn, stop to pick up passengers, and get removed at the end of its route.
 
-1. Using the platform rail, place a short stretch of track on the ground. Make sure that the ground is flat, as the platform rails cannot slope. This will be the first train platform.
+1. Using the [platform rail](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Platform-Rail), place a short stretch of track on the ground. Make sure that the ground is flat, as the platform rails cannot slope. This will be the first train platform.
 1. Go somewhere else and place down another stretch of track on the ground with the platform rails. Try to keep it about the same length as before. This will be the second train platform.
 1. Using normal Minecraft rails, connect the two train platforms together.
 1. Place down an additional normal Minecraft rail on the unconnected end of each platform.
@@ -25,7 +25,7 @@ Congratulations! The building portion of your very first railway network is comp
 
 A station is a rectangular area marked in the world. Each station should completely cover one or more platforms.
 
-1. Obtain the dashboard item and right click to open it.
+1. Obtain the [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboard) item and right click to open it.
    * The menu on the left has three tabs: `Stations`, `Routes`, and `Trains`.
       * The _Stations_ tab is selected by default.
    * The map on the right shows the current world.
@@ -36,7 +36,7 @@ A station is a rectangular area marked in the world. Each station should complet
 1. Move around the map to find the first platform that was built.
 1. On the `Stations` tab, click on the button at the bottom called `Add Station`.
 1. The map is now in edit mode. Left click and drag to draw a rectangular station area over the first platform.
-   * If a mistake is made, just click and drag again. The previously defined station area will disappear.
+   * If a mistake was made, just click and drag again. The previously defined station area will disappear.
 1. At the text box on the bottom left, type in a name for the new station.
 1. Click `Done` when finished.
 1. Move around the map to find the second platform that was built.
@@ -60,7 +60,7 @@ The route is now complete! Hit `Esc` on the keyboard to exit out of the dashboar
 
 ## Schedules
 
-A train schedule must be created for trains to appear. Hours listed on the schedule are based on the [game time](https://minecraft.gamepedia.com/Daylight_cycle), not real life time.
+A [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) schedule must be created for trains to appear. Hours listed on the schedule are based on the [game time](https://minecraft.gamepedia.com/Daylight_cycle), not real life time.
 
 1. Use the brush item to right click on the first platform. A schedule creator menu should appear on the screen.
 1. Drag all the sliders to the very right. This means that five trains will spawn per in-game hour, or every ten seconds in real life.
@@ -79,7 +79,8 @@ A train schedule must be created for trains to appear. Hours listed on the sched
 A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
 
 ## Notes
-* Trains will momentarily stop at each platform. This is normal.
+
+* [Trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) will momentarily stop at each platform. This is normal.
 * Make sure that there are normal Minecraft rails connected to both ends of each platform, or else trains will not move along the route properly.
 * The train with minecarts are not actually made up of real minecarts from the vanilla Minecraft game. In fact, placing in a vanilla minecart manually on the rails won't interact with the routes or schedules at all.
 * The length of the train that will spawn is limited by the length of the first platform on the route.
