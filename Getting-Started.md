@@ -19,6 +19,8 @@ A platform is a section of track where trains can spawn, stop to pick up passeng
 1. Using normal Minecraft rails, connect the two train platforms together.
 1. Place down an additional normal Minecraft rail on the unconnected end of each platform.
 
+> <img alt="Build Platform" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/build-platform.png" width=512/><br>This is an example setup for your railway network. Note the additional normal Minecraft rails on the ends of the platform.
+
 Congratulations! The building portion of your very first railway network is complete.
 
 ## Stations
@@ -43,6 +45,8 @@ A station is a rectangular area marked in the world. Each station should complet
 1. Click on the `Add Station` button again. Draw another rectangular station area, covering the second platform. Type in a name for the second station.
 1. Click `Done` when finished.
 
+> <img alt="Create Station" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/create-station.png" width=512/><br>Two example stations, Northgate and East Green Lake, have been created in the railway dashboard.
+
 The two stations should now be visible on the map.
 
 ## Routes
@@ -55,6 +59,8 @@ A route is simply a list of platforms (not stations). Trains assigned to a route
 1. Click on the second platform on the map. There should now be two entries under the `Routes` tab on the left.
 1. Type in a name for the new route.
 1. Click `Done` when finished.
+
+> <img alt="Create Route" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/create-route.png" width=512/><br>A route serving the two platforms has been created.
 
 The route is now complete! Hit `Esc` on the keyboard to exit out of the railway dashboard.
 
@@ -75,6 +81,10 @@ A [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) sc
    * Since `Shuffle Routes` was deselected, the route corresponding to each departure is also listed.
    * Since `Shuffle Trains` was deselected, the train corresponding to each departure is also listed.
    * The current in-game time is shown on the top right.
+
+> <img alt="Configure Schedule" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/configure-schedule.png" width=512/><br>The left side of the schedule configuration screen has sliders for each in-game hour.<br>The right side of the screen is used for configuring which routes and trains will be used.
+
+> <img alt="View Schedule" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/view-schedule.png" width=512/><br>Right clicking on the platform rail while holding a brush brings up the train schedule for the platform.
 
 A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
 
