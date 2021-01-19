@@ -88,6 +88,8 @@ A [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) sc
 
 A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
 
+> <img alt="Enjoy Ride" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/enjoy-ride.png" width=512/><br>A player is enjoying the train ride.
+
 ## Notes
 
 * [Trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) will momentarily stop at each platform. This is normal.
