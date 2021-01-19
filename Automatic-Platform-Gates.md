@@ -15,7 +15,7 @@ Automatic platform gates require a [pickaxe](https://minecraft.gamepedia.com/Pic
 | Automatic Platform Gates (Glass Section) | Automatic Platform Gates (Door Section)<br><br>_Shapeless Recipe_ | ![Automatic Platform Gates Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/apg_glass.png) |
 | Automatic Platform Gates (Glass End Section) | Automatic Platform Gates (Glass Section)<br><br>_Shapeless Recipe_ | ![Automatic Platform Gates Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/apg_glass_end.png) |
 
-## Usage
+# Usage
 
 There are three different types of automatic platform gates.
 
@@ -25,13 +25,13 @@ There are three different types of automatic platform gates.
 
 The different types of automatic platform gates can be obtained by cycling through the crafting recipes shown above. As of version 3.0 of the mod, platform screen doors and automatic platform gates can no longer be opened by [redstone](https://minecraft.gamepedia.com/Mechanics/Redstone/Circuit). Only trains stopping at the station can open the doors.
 
-### Joining Glass Panes
+## Joining Glass Panes
 
 When first placed, the "glass" and "glass end" sections of the automatic platform gates are only one block wide. If multiple "glass" or "glass end" are next to each other, they can be visually joined together to form a larger window. This can be done by right clicking on the "glass" or "glass end" sections with a brush after they have been placed.
 
 Furthermore, the route map of [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) passing through the station will only show up on the automatic platform gates if two or more "glass" sections are joined together.
 
-### Route Direction Arrows
+## Route Direction Arrows
 
 There is an arrow, a circle, and text on the "glass" section of the automatic platform gates.
 
