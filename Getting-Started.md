@@ -84,7 +84,7 @@ A [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) sc
 
 > <img alt="Configure Schedule" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/configure-schedule.png" width=512/><br>The left side of the schedule configuration screen has sliders for each in-game hour.<br>The right side of the screen is used for configuring which routes and trains will be used.
 
-> <img alt="View Schedule" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/view-schedule.png" width=512/><br>Right clicking on the platform rail while holding a brush brings up the train schedule for the platform.
+> <img alt="View Schedule" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/view-schedule.png" width=512/><br>Right clicking on the platform rail (without holding a brush or the platform rail) brings up the train schedule for the platform.
 
 A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
 
