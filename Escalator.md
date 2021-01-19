@@ -12,7 +12,7 @@ Escalators require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to be mi
 | --- | --- | --- |
 | Escalator | [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust) + [Block of Iron](https://minecraft.gamepedia.com/Block_of_Iron) + [Stone Brick Stairs](https://minecraft.gamepedia.com/Stairs) + [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane)<br><br>_Shapeless Recipe_ | ![Escalator Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/escalator.png) |
 
-## Usage
+# Usage
 
 Building the escalator can be tricky. In the following series of images, the cursor points to the block where the next block should be placed against.
 
