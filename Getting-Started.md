@@ -39,7 +39,7 @@ A station is a rectangular area marked in the world. Each station should complet
 1. On the `Stations` tab, click on the button at the bottom called `Add Station`.
 1. The map is now in edit mode. Left click and drag to draw a rectangular station area over the first platform.
    * If a mistake was made, just click and drag again. The previously defined station area will disappear.
-1. At the text box on the bottom left, type in a name for the new station.
+1. At the text box on the bottom left, type in a name for the new station. Use the `|` character to separate different languages, for example `第一城|City One`.
 1. Click `Done` when finished.
 1. Move around the map to find the second platform that was built.
 1. Click on the `Add Station` button again. Draw another rectangular station area, covering the second platform. Type in a name for the second station.
@@ -57,7 +57,7 @@ A route is simply a list of platforms (not stations). Trains assigned to a route
 1. Click on the button at the bottom called `Add Route`.
 1. The map is now in edit mode. Click on the first platform (in white) on the map. It should show up under the `Routes` tab on the left.
 1. Click on the second platform on the map. There should now be two entries under the `Routes` tab on the left.
-1. Type in a name for the new route.
+1. Type in a name for the new route. Use the `|` character to separate different languages, for example `馬鞍山綫|Ma On Shan Line`.
 1. Click `Done` when finished.
 
 > <img alt="Create Route" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/create-route.png" width=512/><br>A route serving the two platforms has been created.
