@@ -94,7 +94,7 @@ A train made up of minecarts should start spawning every ten (real life) seconds
 
 * [Trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) will momentarily stop at each platform. This is normal.
 * Make sure that there are normal Minecraft rails connected to both ends of each platform, or else trains will not move along the route properly.
-* The train with minecarts are not actually made up of real minecarts from the vanilla Minecraft game. In fact, placing in a vanilla minecart manually on the rails won't interact with the routes or schedules at all.
+* The train with minecarts is not actually made up of real minecarts from the vanilla Minecraft game. In fact, placing in a vanilla minecart manually on the rails won't interact with the routes or schedules at all.
 * The length of the train that will spawn is limited by the length of the first platform on the route.
    * If the platform is too short to spawn even one carriage, no trains will appear!
    * If subsequent platforms along the route are shorter than the length of the trains, the trains might move in unexpected ways. Make sure all platforms along the route are at least as long as the first one.
