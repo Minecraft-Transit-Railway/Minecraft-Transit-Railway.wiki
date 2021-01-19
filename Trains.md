@@ -19,3 +19,23 @@ The train doors will open if there are [platform blocks](https://github.com/jona
 All train types (except for the Minecart) must be boarded by walking onto the train. The train must be stopped at a platform to board passengers. Players can move around within the train car after boarding.
 
 To alight, simply press the dismount key (left shift by default), just like any other vehicle in Minecraft. If the train doors are opened, the player will be alighted on the same side.
+
+# Gallery
+
+> <img alt="SP1900 Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/sp1900-day.png" width=512/><br>SP1900 in the day
+
+> <img alt="SP1900 Mini Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/sp1900-mini-day.png" width=512/><br>SP1900 (Mini) in the day
+
+> <img alt="M Train Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-day.png" width=512/><br>M Train in the day
+
+> <img alt="M Train Mini Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-mini-day.png" width=512/><br>M Train (Mini) in the day
+
+> <img alt="Minecart Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/minecart-day.png" width=512/><br>Minecarts in the day
+
+> <img alt="SP1900 Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/sp1900-night.png" width=512/><br>SP1900 in the night
+
+> <img alt="SP1900 Mini Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/sp1900-mini-night.png" width=512/><br>SP1900 (Mini) in the night
+
+> <img alt="M Train Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-night.png" width=512/><br>M Train in the night
+
+> <img alt="M Train Mini Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-mini-night.png" width=512/><br>M Train (Mini) in the night
