@@ -17,7 +17,7 @@ Platform screen doors require a [pickaxe](https://minecraft.gamepedia.com/Pickax
 | Platform Screen Doors (Glass Section) | Platform Screen Doors (Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass.png) |
 | Platform Screen Doors (Glass End Section) | Platform Screen Doors (Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_end.png) |
 
-## Usage
+# Usage
 
 There are three different types of platform screen doors.
 
@@ -27,13 +27,13 @@ There are three different types of platform screen doors.
 
 The different types of platform screen doors can be obtained by cycling through the crafting recipes shown above. As of version 3.0 of the mod, platform screen doors and automatic platform gates can no longer be opened by [redstone](https://minecraft.gamepedia.com/Mechanics/Redstone/Circuit). Only trains stopping at the station can open the doors.
 
-### Joining Glass Panes
+## Joining Glass Panes
 
 When first placed, the "glass" and "glass end" sections of the platform screen doors are only one block wide. If multiple "glass" or "glass end" sections are next to each other, they can be visually joined together to form a larger window. This can be done by right clicking on the "glass" or "glass end" sections with a brush after they have been placed.
 
 Furthermore, the route map of [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) passing through the station will only show up above the platform screen doors if two or more "glass" sections are joined together.
 
-### Route Direction Arrows
+## Route Direction Arrows
 
 There is an arrow, a circle, and text above the "door" section of the platform screen doors.
 
