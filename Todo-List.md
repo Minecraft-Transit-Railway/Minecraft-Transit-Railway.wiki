@@ -15,5 +15,6 @@ This page contains a list of things that I'm working on. They will be included i
 
 # Bug Fixes
 
+- [ ] Weird behaviour when placing multi-block structures (PSD/APG, station name) in protected spawn chunks when not OP on a server
 - [ ] Trains stacking on top of each other
 - [ ] Randomly broken/disconnected trains
