@@ -1,4 +1,4 @@
-This page is a list of things that I'm working on. They will be included in future mod releases and are not in any particular order.
+This page contains a list of things that I'm working on. They will be included in future mod releases and are not in any particular order.
 
 # Features
 
