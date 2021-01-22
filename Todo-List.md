@@ -2,10 +2,10 @@ This page contains a list of things that I'm working on. They will be included i
 
 # Features
 
-- [X] Flower glass fences
+- [X] Flower glass fences and ticket machines
 - [ ] Sounds
 - [ ] More trains
-- [ ] Rubbish bins and ticket machines from the old versions of the MTR mod
+- [ ] Rubbish bins from the old versions of the MTR mod
 - [ ] [Station entrance signs](https://i.pinimg.com/originals/82/b9/d5/82b9d551fdd54e2ec548634e878c36a2.jpg)
 - [ ] [Direction, platform, and exit signs](https://i.pinimg.com/originals/17/5a/54/175a546ab17a5696322e09d922eae409.jpg)
 - [ ] More types of platform screen doors, like [this one](https://upload.wikimedia.org/wikipedia/commons/5/5c/MTR_Hong_Kong_platform_screen_doors.jpg)
