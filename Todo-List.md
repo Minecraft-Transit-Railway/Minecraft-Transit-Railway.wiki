@@ -11,7 +11,8 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] Interchanges on PSD/APG route maps
 - [ ] Combine PSD/APG destinations if they are the same
 - [ ] Remove the need to place an extra rail on both ends of platform rails
-- [ ] Render train connections
+- [ ] Render train connections and bogies
+- [ ] Auto generated system map
 
 # Bug Fixes
 
