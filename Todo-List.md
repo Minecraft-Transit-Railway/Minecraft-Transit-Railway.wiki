@@ -14,6 +14,7 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] Remove the need to place an extra rail on both ends of platform rails
 - [ ] Render train connections and bogies
 - [ ] Auto generated system map
+- [ ] Functional Single Journey Tickets or Octopus
 
 # Bug Fixes
 
