@@ -12,6 +12,7 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] Render train connections and bogies
 - [ ] Auto generated system map
 - [ ] Functional Single Journey Tickets or Octopus
+- [ ] Configurable train speeds and platform dwell times
 - [ ] Lift
 
 # Bug Fixes
