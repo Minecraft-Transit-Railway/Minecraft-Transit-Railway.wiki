@@ -6,11 +6,12 @@ There are currently five different train types in the mod.
 
 | Name | Colour | Maximum Speed (blocks per second) | Car Length (blocks) | Passenger Capacity (per car) | Boarding Method | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 10 | 1 | 1 | Right clicking | Although they look visually similar, this is different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
-| SP1900 | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 18 | 24 | 50 | Walk-on | These are modelled after the [SP1900 EMU](https://en.wikipedia.org/wiki/SP1900_EMU) manufactured by Kinki Sharyo and Kawasaki. |
-| SP1900 (Mini) | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 18 | 12 | 20 | Walk-on | The miniature version is a smaller SP1900 train with only two passenger doorways on each side. |
-| M Train | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 18 | 24 | 50 | Walk-on | These are modelled after the [Metro Cammell EMU](https://en.wikipedia.org/wiki/MTR_Metro_Cammell_EMU_(DC)) manufactured by Metro-Cammell and GEC-Alstom. |
-| M Train (Mini) | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 18 | 9 | 20 | Walk-on | The miniature version is a smaller M Train with only two passenger doorways on each side. |
+| Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 20 | 1 | 1 | Right clicking | Although they look visually similar, this is different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
+| SP1900 | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 40 | 24 | 50 | Walk-on | These are modelled after the [SP1900 EMU](https://en.wikipedia.org/wiki/SP1900_EMU) manufactured by Kinki Sharyo and Kawasaki. |
+| SP1900 (Mini) | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 40 | 12 | 20 | Walk-on | The miniature version is a smaller SP1900 train with only two passenger doorways on each side. |
+| M Train | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 40 | 24 | 50 | Walk-on | These are modelled after the [Metro Cammell EMU](https://en.wikipedia.org/wiki/MTR_Metro_Cammell_EMU_(DC)) manufactured by Metro-Cammell and GEC-Alstom. |
+| M Train (Mini) | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 40 | 9 | 20 | Walk-on | The miniature version is a smaller M Train with only two passenger doorways on each side. |
+| Light Rail (Phase 1) | ![#FA831F](https://via.placeholder.com/16/FA831F/000000?text=+) #FA831F | 24 | 9 | 20 | Walk-on | These are modelled after the [Light Rail (Phase 1)](https://en.wikipedia.org/wiki/Light_Rail_(MTR)) trains manufactured by Comeng. |
 
 # Behaviour
 
