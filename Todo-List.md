@@ -13,11 +13,13 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] Render train connections and bogies
 - [ ] Auto generated system map
 - [ ] Functional Single Journey Tickets or Octopus
-- [ ] Configurable train speeds and platform dwell times
+- [ ] Configurable train speeds (probably by speed limit signs?) and platform dwell times
 - [ ] Lift
+- [ ] Switch tracks
 
 # Bug Fixes
 
 - [ ] Weird behaviour when placing multi-block structures (PSD/APG, station name) in protected spawn chunks when not OP on a server
 - [ ] Trains stacking on top of each other
 - [ ] Randomly broken/disconnected trains
+- [ ] Concurrent modification exceptions!
