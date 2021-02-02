@@ -8,7 +8,7 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] [Direction, platform, and exit signs](https://i.pinimg.com/originals/17/5a/54/175a546ab17a5696322e09d922eae409.jpg)
 - [ ] More types of platform screen doors, like [this one](https://upload.wikimedia.org/wikipedia/commons/5/5c/MTR_Hong_Kong_platform_screen_doors.jpg)
 - [ ] Pre PSD/APG platform route signs
-- [ ] Interchanges on PSD/APG route maps
+- [X] Interchanges on PSD/APG route maps
 - [ ] Remove the need to place an extra rail on both ends of platform rails
 - [ ] Render train connections and bogies
 - [ ] Auto generated system map
