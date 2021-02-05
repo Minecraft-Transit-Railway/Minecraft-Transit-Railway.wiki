@@ -42,3 +42,9 @@ There can be only one piece of text for each sign. For example, when adding text
 The first four icons that include text have special functions. They can display a platform number or a route in the station. Click the button multiple times to cycle through the available platforms or routes.
 
 The last button, `Reset Sign`, clears the unit being currently edited. If all units are cleared, the railway sign will have a metallic texture.
+
+# Gallery
+
+> <img alt="Centown 1" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-1.png" width=512/><br>An example of a railway sign displaying a route in the station
+
+> <img alt="Centown 2" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-2.png" width=512/><br>An example of [route signs](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Route-Sign) and railway signs pointing to other platforms and exits
