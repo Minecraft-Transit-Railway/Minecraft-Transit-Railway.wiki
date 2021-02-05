@@ -21,3 +21,7 @@ Route signs require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to be m
 The route sign should be placed inside an existing station. Stations areas are defined with the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard).
 
 Right clicking the white portion of the route sign with a brush will alternate between existing platforms in the station. Right clicking the black portion (at the top) with a brush will toggle the arrow directions.
+
+# Gallery
+
+> <img alt="All Route Signs" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/route-sign/all-route-signs.png" width=512/><br>All four route signs side by side at a [light rail](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) stop
