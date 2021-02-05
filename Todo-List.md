@@ -4,6 +4,7 @@ This page contains a list of things that I'm working on. They will be included i
 
 - [ ] Sounds
 - [ ] More trains
+- [ ] Mini Light Rail train
 - [ ] Rubbish bins from the old versions of the MTR mod
 - [ ] More types of platform screen doors, like [this one](https://upload.wikimedia.org/wikipedia/commons/5/5c/MTR_Hong_Kong_platform_screen_doors.jpg)
 - [ ] Pre PSD/APG platform route signs
