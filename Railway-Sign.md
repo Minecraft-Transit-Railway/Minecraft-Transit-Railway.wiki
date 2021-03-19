@@ -39,7 +39,7 @@ A lot of the icons include text; these buttons appear longer in the selection me
 
 There can be only one piece of text for each sign. For example, when adding text that flows to the right (left justified), all existing icons to the right of the new text will get removed. Similarly, if an icon is added to the right of the existing text, the text will get removed. The same principle applies for text flowing to the left (right justified).
 
-The first four icons that include text have special functions. They can display a platform number or a route in the station. Click the button multiple times to cycle through the available platforms or routes.
+The "Platform" and "Route" buttons have special functions. They can configured to display platform number(s) or route(s) in the station. Click to select available platforms or routes.
 
 The last button, `Reset Sign`, clears the unit being currently edited. If all units are cleared, the railway sign will have a metallic texture.
 
