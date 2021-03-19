@@ -33,7 +33,7 @@ The sign be edited by right clicking the front or back face with a brush. The fa
 
 The `Edit` buttons on the top row is used for editing each unit of the sign. For example, if the sign has a length of 4, there will be four edit buttons at the top. When one of the `Edit` buttons is clicked, different icons will show up below. Clicking on one of the icons will add it to the selected unit.
 
-> <img alt="Railway Sign Configuration Screen" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/gui.png" width=512/><br>The railway configuration screen for a sign with a length of 4
+> <img alt="Railway Sign Configuration Screen" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/gui.png" width=512/><br>The railway configuration screen for a sign with a length of 5
 
 A lot of the icons include text; these buttons appear longer in the selection menu.
 
