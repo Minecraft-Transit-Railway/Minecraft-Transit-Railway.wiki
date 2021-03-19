@@ -18,8 +18,9 @@ The railway dashboard has three tabs used to manage the railway.
 
 | Tab | Functionality |
 | --- | --- |
-| Stations | <li>Create a station with the `Add Station` button<li>Edit a station's name, colour, or area<li>Delete a station |
+| Stations | <li>Create a station with the `Add Station` button<li>Edit a station's name, colour, or area<li>Delete a station<li>List platforms in a station and edit the dwell time and platform number for each listed platform |
 | Routes | <li>Create a route with the `Add Routes` button<li>Edit a route's name or colour<li>Add a platform to an existing route<li>Remove a platform from an existing route<li>Reorder platforms on a route<li>Delete a route |
+| Options... | <li>Edit client-side options for the mod<li>User settings will persist across worlds and servers |
 
 ## Station / Route Name Field
 
@@ -42,6 +43,15 @@ When two or more routes share the same exact colour (same RGB hex code), they wi
 Two pipe characters, `||`, are used to add notes to the end of each route. The notes will not be shown in any signs; they will only appear in the dashboard.
 
 It is recommended to have the same line name (before the `||`) for routes that need to be grouped together. For example, two routes in the same group could be named `東涌綫|Tung Chung Line||Westbound` and `東涌綫|Tung Chung Line||Eastbound`. If the line names are different, a random name will be chosen to be used on signs.
+
+## Using the Map
+
+While not editing a station or route, a platform on the map can be clicked on to bring up a platform configuration screen. The following properties for a platform can then be edited:
+
+| Field | Description |
+| --- | --- |
+| Platform Number | <li>Generally, platforms in a station are numbered to reduce confusion for passengers.<li>Although uncommon in the real world, letters or even words can be used as the platform "number". |
+| Dwell Time | <li>This determines how long a train should stop at the platform.<li>Generally, the value should be set to be low enough so that the next train would not arrive before the current train departs. |
 
 # Gallery
 
