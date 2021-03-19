@@ -39,6 +39,6 @@ There is an arrow, a circle, and text above the "door" section of the platform s
 
 The arrow indicates the direction of travel of incoming [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) and can be reconfigured by right clicking the top section (the white part) above the doors.
 
-The circle consists of the colours of routes that enter the platform. In the centre of the circle, the platform number is shown. Refer to the [platform rail](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Platform-Rail) for directions on how to change the platform number.
+The circle consists of the colours of routes that enter the platform. In the centre of the circle, the platform number is shown. The platform number can be changed in the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard).
 
 Finally, the text lists the destinations of all routes that enter the platform. By default, the first line supports CJK characters and the following lines do not. This can be changed by editing the [language file](https://minecraft.gamepedia.com/Language).
