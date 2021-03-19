@@ -45,6 +45,8 @@ The last button, `Reset Sign`, clears the unit being currently edited. If all un
 
 # Gallery
 
-> <img alt="Centown 1" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-1.png" width=512/><br>An example of a railway sign displaying a route in the station
+> <img alt="Centown 1" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-1.png" width=512/><br>Examples of railway signs in the station
 
-> <img alt="Centown 2" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-2.png" width=512/><br>An example of [route signs](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Route-Sign) and railway signs pointing to other platforms and exits
+> <img alt="Centown 2" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-2.png" width=512/><br>A railway sign pointing towards two platforms
+
+> <img alt="Centown 2" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-2.png" width=512/><br>A railway sign pointing towards two routes
