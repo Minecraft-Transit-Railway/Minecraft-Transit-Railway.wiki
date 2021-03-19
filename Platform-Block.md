@@ -14,9 +14,9 @@ Platform blocks require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to 
 
 # Usage
 
-The platform block should be placed next to or one block away from a rail. It will orient itself automatically; the white strip will face towards the rail while the yellow line will face away from the rail.
+The platform block should be placed next to or one block away from a rail. It will orient itself automatically; the white strip will face towards air while the yellow line will face towards other solid blocks.
 
-When [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) arrive on [platform rails](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Platform-Rail), the way to open the train doors is to have platform blocks next to or one block away from each piece of platform rail.
+When [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) arrive at a platform, the platform blocks by the rail will allow the train to open its doors.
 
 > <img alt="Platform Next To Rail" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/platform/platform-next-to-rail.png" width=512/><br>Platform blocks should be next to or one block away from rails.
 
