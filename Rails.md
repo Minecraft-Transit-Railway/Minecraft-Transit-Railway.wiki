@@ -1,4 +1,4 @@
-[Trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) require rails to run on. As of beta-5, trains no longer use the default Minecraft tracks. Instead, custom rails with custom shapes can be created.
+[Trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) require rails to run on. As of version 3.0.0-beta-5, trains no longer use the default Minecraft tracks. Instead, custom rails with custom shapes can be created.
 
 There are two parts for rail creation: the rail node and the rail connector item. A third component, the rail remover item, can be used to remove rails if a mistake was made.
 
