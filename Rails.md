@@ -23,3 +23,40 @@ Rail connectors and the rail remover can only be obtained by crafting.
 | Rail Connector (Diamond) | [Diamond Block](https://minecraft.gamepedia.com/Block_of_Diamond) + [Rail](https://minecraft.gamepedia.com/Rail) + [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)<br><br>_Shaped Recipe_ | ![Rail Connector (Diamond) Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_connector_6_diamond.png) |
 | Rail Connector (Platform) | [Redstone Block](https://minecraft.gamepedia.com/Block_of_Redstone) + [Rail](https://minecraft.gamepedia.com/Rail) + [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)<br><br>_Shaped Recipe_ | ![Rail Connector (Platform) Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_connector_platform.png) |
 | Rail Remover | [Lava Bucket](https://minecraft.gamepedia.com/Lava_Bucket) + [Rail](https://minecraft.gamepedia.com/Rail) + [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)<br><br>_Shaped Recipe_ | ![Rail Remover Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_remover.png) |
+
+# Usage
+
+The rail node is a block that is used to mark where a section of rail starts and ends. The rail connector item is used to create the actual rail between two nodes.
+
+1. Place down a rail node in the world.
+1. Place down another rail node in the world, at least several blocks away from the first one.
+1. Right click on one of the rail nodes with any of the rail connector items. The rail connector item should start flashing in the inventory.
+1. Right click on the other rail node with the same rail connector item. If the nodes are oriented logically, they will be joined.
+
+## Types of Rail Connectors
+
+Each of the rail connector items serve a different purpose.
+
+| Rail Connector Type | Function |
+| --- | --- |
+| Wooden | Sets a passing train's speed to 20 km/h |
+| Stone | Sets a passing train's speed to 40 km/h |
+| Iron | Sets a passing train's speed to 80 km/h |
+| Obsidian | Sets a passing train's speed to 120 km/h |
+| Blaze | Sets a passing train's speed to 160 km/h |
+| Diamond | Sets a passing train's speed to 300 km/h |
+| Platform | <li>Creates a platform (visible on the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard))<li>Slows a passing train to a stop if the train is set to stop at the platform |
+
+Each rail node can have multiple rail types (except for the platform rail type) connected to it. Only one platform rail may be connected to each rail node.
+
+If a rail connector is used over an existing section of rail, its type will be replaced with the type of the new rail connector. For example, using an iron rail connector over two rail nodes already connected with a stone rail connector will overwrite it, creating an iron rail of exactly the same shape.
+
+If a rail node is destroyed, all rails connecting to that node will be removed as well.
+
+## Rail Remover
+
+The rail remover works just like the rail connectors, except that it is used to remove existing connections.
+
+1. Find two rail nodes that have been previously connected.
+1. Right click on one of the rail nodes with the rail remover. The rail remover item should start flashing in the inventory.
+1. Right click on the other rail node with the same rail remover item. An existing rail connecting the two nodes will be removed.
