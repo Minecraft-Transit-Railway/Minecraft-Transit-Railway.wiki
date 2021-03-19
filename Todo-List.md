@@ -14,7 +14,6 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] Functional Single Journey Tickets or Octopus
 - [ ] Lift
 - [ ] Calligraphy station names
-- [X] Switch tracks
 - [ ] Redstone powered PSD/APG
 - [ ] Tools to speed convert PSD/APG
 - [ ] Better door animations (like the light rail)
