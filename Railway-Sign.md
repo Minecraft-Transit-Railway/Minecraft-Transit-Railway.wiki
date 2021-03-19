@@ -49,4 +49,4 @@ The last button, `Reset Sign`, clears the unit being currently edited. If all un
 
 > <img alt="Centown 2" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-2.png" width=512/><br>A railway sign pointing towards two platforms
 
-> <img alt="Centown 2" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-2.png" width=512/><br>A railway sign pointing towards two routes
+> <img alt="Centown 3" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/railway-sign/centown-3.png" width=512/><br>A railway sign pointing towards two routes
