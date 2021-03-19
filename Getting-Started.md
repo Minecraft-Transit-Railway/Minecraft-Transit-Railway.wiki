@@ -36,7 +36,7 @@ Congratulations! The building portion of your very first railway network is comp
 A station is a rectangular area marked in the world. Each station should completely cover one or more platforms.
 
 1. Obtain the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item and right click to open it.
-   * The menu on the left has three tabs: `Stations`, `Routes`, and `Trains`.
+   * The menu on the left has three tabs: `Stations`, `Routes`, and `Options...`.
       * The _Stations_ tab is selected by default.
    * The map on the right shows the current world.
       * The blue dot with a white outline marks the current player location.
