@@ -27,6 +27,8 @@ A platform is a section of track where trains can spawn, stop to pick up passeng
 1. Go somewhere else and create another platform rail, not connected to the first one. Try to keep it about the same length as before. This will be the second train platform.
 1. Connect the two train platforms together using any of the other rail connector items (not the platform rail connector item). Use more rail nodes if necessary.
 
+> <img alt="Building the Platform" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/build-platform.png" width=512/><br>An example of two platform rails connected by another rail
+
 Congratulations! The building portion of your very first railway network is complete.
 
 ## Stations
@@ -81,7 +83,17 @@ A [train](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) sc
 1. Hover over `Minecart` and click on the `+` button. The `Minecart` should now appear under  the `Trains` section.
 1. Hit `Esc` on the keyboard to exit out of the menu.
 
-A train made up of minecarts should start spawning every ten (real life) seconds. Right click on any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
+> <img alt="Configure Schedule" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/configure-schedule.png" width=512/><br>Clicking on the clock icon for each route brings up the schedule configuration screen.
+
+A train made up of minecarts should start spawning every ten (real life) seconds.
+
+## Platform Blocks
+
+[Platform blocks](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Platform-Block) are required to pick up passengers. Place down a row of platform blocks by each platform rail.
+
+> <img alt="Platform Blocks" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/platform-next-to-rail.png" width=512/><br>Platform blocks should be placed by the platform rail.
+
+Walk onto any of the minecarts to hop in. Enjoy the ride; your first railway is complete!
 
 > <img alt="Enjoy Ride" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/getting-started/enjoy-ride.png" width=512/><br>A player is enjoying the train ride.
 
