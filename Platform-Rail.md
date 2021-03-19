@@ -1,3 +1,7 @@
+# IMPORTANT NOTE
+
+> As of version 3.0.0-beta-5, the platform rail has been removed. Please use the [rail nodes and rail connectors](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Rails) instead.
+
 The platform rail is a special type of [rail](https://minecraft.gamepedia.com/Rail) that is used to define platforms. It is similar to other Minecraft rails, except that it cannot slope or curve.
 
 # Obtaining
