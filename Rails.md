@@ -31,7 +31,7 @@ The rail node is a block that is used to mark where a section of rail starts and
 1. Place down a rail node in the world.
 1. Place down another rail node in the world, at least several blocks away from the first one.
 1. Right click on one of the rail nodes with any of the rail connector items. The rail connector item should start flashing in the inventory.
-1. Right click on the other rail node with the same rail connector item. If the nodes are oriented logically, they will be joined.
+1. Right click on the other rail node with the same rail connector item. If the nodes are oriented logically, they will be joined. See the [Valid Rail Configurations](#valid-rail-configurations) section for more information.
 
 ## Types of Rail Connectors
 
@@ -60,3 +60,13 @@ The rail remover works just like the rail connectors, except that it is used to 
 1. Find two rail nodes that have been previously connected.
 1. Right click on one of the rail nodes with the rail remover. The rail remover item should start flashing in the inventory.
 1. Right click on the other rail node with the same rail remover item. An existing rail connecting the two nodes will be removed.
+
+## Valid Rail Configurations
+
+The following table shows the possible configurations for two rail nodes to be connected.
+
+| Description | Before Connecting | After Connecting |
+| --- | --- | --- |
+| Straight Line | ![Straight Line Before Connecting](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/rails/straight-1.png) | ![Straight Line After Connecting](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/rails/straight-2.png) |
+| 90 Degree Turn | ![90 Degree Turn Before Connecting](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/rails/90-1.png) | ![90 Degree Turn After Connecting](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/rails/90-2.png) |
+| S-Shape Curve | ![S-Shape Curve Before Connecting](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/rails/s-1.png) | ![S-Shape Curve After Connecting](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/rails/s-2.png) |
