@@ -2,7 +2,7 @@ As of version 3.0.0-beta-5 of the mod, trains can only be created by schedules f
 
 # Types
 
-There are currently five different train types in the mod.
+There are currently eight different train types in the mod.
 
 | Name | Colour | Car Length (blocks) | Notes |
 | --- | --- | --- | --- |
