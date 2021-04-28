@@ -6,14 +6,17 @@ There are currently eight different train types in the mod.
 
 | Name | Colour | Car Length (blocks) | Notes |
 | --- | --- | --- | --- |
-| Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 1 | Although they look visually similar, this is different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
 | SP1900 | ![#003399](https://via.placeholder.com/16/003399/000000?text=+) #003399 | 24 | These are modelled after the [SP1900 EMU](https://en.wikipedia.org/wiki/SP1900_EMU) manufactured by Kinki Sharyo and Kawasaki. |
 | SP1900 (Mini) | ![#003399](https://via.placeholder.com/16/003399/000000?text=+) #003399 | 12 | The miniature version is a smaller SP1900 train with only two passenger doorways on each side. |
 | C1141A | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 24 | These are modelled after the [MTR CRRC Changchun EMU](https://en.wikipedia.org/wiki/MTR_CRRC_Changchun_EMU) manufactured by CRRC Changchun Railway Vehicles. They are also known as the TML C Train or by the stock bid 1141A. |
 | C1141A (Mini) | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 12 | The miniature version is a smaller MTR CRRC Changchun EMU train with only two passenger doorways on each side. |
 | M Train | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 24 | These are modelled after the [Metro Cammell EMU](https://en.wikipedia.org/wiki/MTR_Metro_Cammell_EMU_(DC)) manufactured by Metro-Cammell and GEC-Alstom. |
 | M Train (Mini) | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 9 | The miniature version is a smaller M Train with only two passenger doorways on each side. |
-| Light Rail (Phase 1) | ![#FA831F](https://via.placeholder.com/16/FA831F/000000?text=+) #FA831F | 20 | These are modelled after the [Light Rail (Phase 1)](https://en.wikipedia.org/wiki/Light_Rail_(MTR)) trains manufactured by Comeng. |
+| CAF Tung Chung Line Train | ![#F69447](https://via.placeholder.com/16/F69447/000000?text=+) #F69447| 24 | These are modelled after the [Adtranz–CAF EMU](https://en.wikipedia.org/wiki/MTR_Adtranz%E2%80%93CAF_EMU) manufactured by AdTranz and Construcciones y Auxiliar de Ferrocarriles. |
+| CAF Tung Chung Line Train (Mini) | ![#F69447](https://via.placeholder.com/16/F69447/000000?text=+) #F69447| 9 | The miniature version is a smaller CAF Tung Chung Line Train with only two passenger doorways on each side. |
+| CAF Airport Express Train | ![#008D8D](https://via.placeholder.com/16/008D8D/000000?text=+) #008D8D | 24 | These are modelled after the [Adtranz–CAF EMU](https://en.wikipedia.org/wiki/MTR_Adtranz%E2%80%93CAF_EMU) manufactured by AdTranz and Construcciones y Auxiliar de Ferrocarriles. The exterior is visually similar to the Tung Chung Line trains but these trains have a fancier interior. |
+| Light Rail (Phase 1) | ![#D2A825](https://via.placeholder.com/16/D2A825/000000?text=+) #D2A825| 22 | These are modelled after the [Light Rail (Phase 1)](https://en.wikipedia.org/wiki/Light_Rail_(MTR)) trains manufactured by Comeng. |
+| Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 1 | Although they look visually similar, these are different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
 
 # Behaviour
 
@@ -27,11 +30,19 @@ To alight, simply walk off the train when the train doors are open. In the case 
 
 > <img alt="SP1900 Mini Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/sp1900-mini-day.png" width=512/><br>SP1900 (Mini) in the day
 
+> <img alt="C1141A Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/c1141a-day.png" width=512/><br>C1141A in the day
+
+> <img alt="C1141A Mini Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/c1141a-mini-day.png" width=512/><br>C1141A (Mini) in the day
+
 > <img alt="M Train Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-day.png" width=512/><br>M Train in the day
 
 > <img alt="M Train Mini Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-mini-day.png" width=512/><br>M Train (Mini) in the day
 
-> <img alt="Minecart Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/minecart-day.png" width=512/><br>Minecarts in the day
+> <img alt="CAF Tung Chung Line Train Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/a-train-tcl-day.png" width=512/><br>CAF Tung Chung Line Train in the day
+
+> <img alt="CAF Tung Chung Line Train Mini Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/a-train-tcl-mini-day.png" width=512/><br>CAF Tung Chung Line Train (Mini) in the day
+
+> <img alt="CAF Airport Express Train Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/a-train-ael-day.png" width=512/><br>CAF Airport Express Train in the day
 
 > <img alt="SP1900 Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/sp1900-night.png" width=512/><br>SP1900 in the night
 
@@ -40,3 +51,11 @@ To alight, simply walk off the train when the train doors are open. In the case 
 > <img alt="M Train Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-night.png" width=512/><br>M Train in the night
 
 > <img alt="M Train Mini Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/m-train-mini-night.png" width=512/><br>M Train (Mini) in the night
+
+> <img alt="CAF Tung Chung Line Train Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/a-train-tcl-night.png" width=512/><br>CAF Tung Chung Line Train in the night
+
+> <img alt="CAF Tung Chung Line Train Mini Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/a-train-tcl-mini-night.png" width=512/><br>CAF Tung Chung Line Train (Mini) in the night
+
+> <img alt="CAF Airport Express Train Night" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/a-train-ael-night.png" width=512/><br>CAF Airport Express Train in the night
+
+> <img alt="Minecart Day" src="https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/trains/minecart-day.png" width=512/><br>Minecarts in the day
