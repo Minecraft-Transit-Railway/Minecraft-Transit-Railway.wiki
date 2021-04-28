@@ -12,20 +12,32 @@ Platform screen doors require a [pickaxe](https://minecraft.gamepedia.com/Pickax
 
 ## Crafting
 
+### Base Recipe
+
 | Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- | --- |
 | Platform Screen Doors (Type 1, Door Section) | [Redstone Block](https://minecraft.gamepedia.com/Block_of_Redstone) + [Iron Door](https://minecraft.gamepedia.com/Door) + [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) + [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 1](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_1_1.png) |
+
+### Conversion Recipes (Same Type)
+
+| Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
+| --- | --- | --- |
 | Platform Screen Doors (Type 1, Door Section) | Platform Screen Doors (Type 1, Glass End Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 2](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_1_2.png) |
-| Platform Screen Doors (Type 1, Door Section) | Platform Screen Doors (Type 2, Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 2](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_1_3.png) |
 | Platform Screen Doors (Type 1, Glass Section) | Platform Screen Doors (Type 1, Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_1_1.png) |
-| Platform Screen Doors (Type 1, Glass Section) | Platform Screen Doors (Type 2, Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_1_2.png) |
 | Platform Screen Doors (Type 1, Glass End Section) | Platform Screen Doors (Type 1, Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_end_1_1.png) |
-| Platform Screen Doors (Type 1, Glass End Section) | Platform Screen Doors (Type 2, Glass End Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_end_1_2.png) |
 | Platform Screen Doors (Type 2, Door Section) | Platform Screen Doors (Type 2, Glass End Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 2](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_2_1.png) |
-| Platform Screen Doors (Type 2, Door Section) | Platform Screen Doors (Type 1, Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 2](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_2_2.png) |
 | Platform Screen Doors (Type 2, Glass Section) | Platform Screen Doors (Type 2, Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_2_1.png) |
-| Platform Screen Doors (Type 2, Glass Section) | Platform Screen Doors (Type 1, Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_2_2.png) |
 | Platform Screen Doors (Type 2, Glass End Section) | Platform Screen Doors (Type 2, Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_end_2_1.png) |
+
+### Conversion Recipes (Different Type)
+
+| Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
+| --- | --- | --- |
+| Platform Screen Doors (Type 1, Door Section) | Platform Screen Doors (Type 2, Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 2](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_1_3.png) |
+| Platform Screen Doors (Type 1, Glass Section) | Platform Screen Doors (Type 2, Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_1_2.png) |
+| Platform Screen Doors (Type 1, Glass End Section) | Platform Screen Doors (Type 2, Glass End Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_end_1_2.png) |
+| Platform Screen Doors (Type 2, Door Section) | Platform Screen Doors (Type 1, Door Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 2](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_door_2_2.png) |
+| Platform Screen Doors (Type 2, Glass Section) | Platform Screen Doors (Type 1, Glass Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 3](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_2_2.png) |
 | Platform Screen Doors (Type 2, Glass End Section) | Platform Screen Doors (Type 1, Glass End Section)<br><br>_Shapeless Recipe_ | ![Platform Screen Doors Crafting Recipe 4](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/psd_glass_end_2_2.png) |
 
 # Usage
