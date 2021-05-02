@@ -4,19 +4,19 @@ As of version 3.0.0-beta-5 of the mod, trains can only be created by schedules f
 
 There are currently eight different train types in the mod.
 
-| Name | Colour | Car Length (blocks) | Notes |
-| --- | --- | --- | --- |
-| SP1900 | ![#003399](https://via.placeholder.com/16/003399/000000?text=+) #003399 | 24 | These are modelled after the [SP1900 EMU](https://en.wikipedia.org/wiki/SP1900_EMU) manufactured by Kinki Sharyo and Kawasaki. |
-| SP1900 (Mini) | ![#003399](https://via.placeholder.com/16/003399/000000?text=+) #003399 | 12 | The miniature version is a smaller SP1900 train with only two passenger doorways on each side. |
-| C1141A | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 24 | These are modelled after the [MTR CRRC Changchun EMU](https://en.wikipedia.org/wiki/MTR_CRRC_Changchun_EMU) manufactured by CRRC Changchun Railway Vehicles. They are also known as the TML C Train or by the stock bid 1141A. |
-| C1141A (Mini) | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 12 | The miniature version is a smaller MTR CRRC Changchun EMU train with only two passenger doorways on each side. |
-| M Train | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 24 | These are modelled after the [Metro Cammell EMU](https://en.wikipedia.org/wiki/MTR_Metro_Cammell_EMU_(DC)) manufactured by Metro-Cammell and GEC-Alstom. |
-| M Train (Mini) | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 9 | The miniature version is a smaller M Train with only two passenger doorways on each side. |
-| CAF Tung Chung Line Train | ![#F69447](https://via.placeholder.com/16/F69447/000000?text=+) #F69447| 24 | These are modelled after the [Adtranz–CAF EMU](https://en.wikipedia.org/wiki/MTR_Adtranz%E2%80%93CAF_EMU) manufactured by AdTranz and Construcciones y Auxiliar de Ferrocarriles. |
-| CAF Tung Chung Line Train (Mini) | ![#F69447](https://via.placeholder.com/16/F69447/000000?text=+) #F69447| 9 | The miniature version is a smaller CAF Tung Chung Line Train with only two passenger doorways on each side. |
-| CAF Airport Express Train | ![#008D8D](https://via.placeholder.com/16/008D8D/000000?text=+) #008D8D | 24 | These are modelled after the [Adtranz–CAF EMU](https://en.wikipedia.org/wiki/MTR_Adtranz%E2%80%93CAF_EMU) manufactured by AdTranz and Construcciones y Auxiliar de Ferrocarriles. The exterior is visually similar to the Tung Chung Line trains but these trains have a fancier interior. |
-| Light Rail (Phase 1) | ![#D2A825](https://via.placeholder.com/16/D2A825/000000?text=+) #D2A825| 22 | These are modelled after the [Light Rail (Phase 1)](https://en.wikipedia.org/wiki/Light_Rail_(MTR)) trains manufactured by Comeng. |
-| Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 1 | Although they look visually similar, these are different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
+| Name | Colour | Car Length (blocks) | Identifier | Notes |
+| --- | --- | --- | --- | --- |
+| SP1900 | ![#003399](https://via.placeholder.com/16/003399/000000?text=+) #003399 | 24 | `sp1900` | These are modelled after the [SP1900 EMU](https://en.wikipedia.org/wiki/SP1900_EMU) manufactured by Kinki Sharyo and Kawasaki. |
+| SP1900 (Mini) | ![#003399](https://via.placeholder.com/16/003399/000000?text=+) #003399 | 12 | `sp1900_mini` | The miniature version is a smaller SP1900 train with only two passenger doorways on each side. |
+| C1141A | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 24 | `c1141a` | These are modelled after the [MTR CRRC Changchun EMU](https://en.wikipedia.org/wiki/MTR_CRRC_Changchun_EMU) manufactured by CRRC Changchun Railway Vehicles. They are also known as the TML C Train or by the stock bid 1141A. |
+| C1141A (Mini) | ![#B42249](https://via.placeholder.com/16/B42249/000000?text=+) #B42249 | 12 | `c1141a_mini` | The miniature version is a smaller MTR CRRC Changchun EMU train with only two passenger doorways on each side. |
+| M Train | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 24 | `m_train` | These are modelled after the [Metro Cammell EMU](https://en.wikipedia.org/wiki/MTR_Metro_Cammell_EMU_(DC)) manufactured by Metro-Cammell and GEC-Alstom. |
+| M Train (Mini) | ![#999999](https://via.placeholder.com/16/999999/000000?text=+) #999999 | 9 | `m_train_mini` | The miniature version is a smaller M Train with only two passenger doorways on each side. |
+| CAF Tung Chung Line Train | ![#F69447](https://via.placeholder.com/16/F69447/000000?text=+) #F69447| 24 | `a_train_tcl` | These are modelled after the [Adtranz–CAF EMU](https://en.wikipedia.org/wiki/MTR_Adtranz%E2%80%93CAF_EMU) manufactured by AdTranz and Construcciones y Auxiliar de Ferrocarriles. |
+| CAF Tung Chung Line Train (Mini) | ![#F69447](https://via.placeholder.com/16/F69447/000000?text=+) #F69447| 9 | `a_train_tcl_mini` | The miniature version is a smaller CAF Tung Chung Line Train with only two passenger doorways on each side. |
+| CAF Airport Express Train | ![#008D8D](https://via.placeholder.com/16/008D8D/000000?text=+) #008D8D | 24 | `a_train_ael` | These are modelled after the [Adtranz–CAF EMU](https://en.wikipedia.org/wiki/MTR_Adtranz%E2%80%93CAF_EMU) manufactured by AdTranz and Construcciones y Auxiliar de Ferrocarriles. The exterior is visually similar to the Tung Chung Line trains but these trains have a fancier interior. |
+| Light Rail (Phase 1) | ![#D2A825](https://via.placeholder.com/16/D2A825/000000?text=+) #D2A825| 22 | `light_rail_1` | These are modelled after the [Light Rail (Phase 1)](https://en.wikipedia.org/wiki/Light_Rail_(MTR)) trains manufactured by Comeng. |
+| Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 1 | `minecart` | Although they look visually similar, these are different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
 
 # Behaviour
 
