@@ -22,15 +22,17 @@ To add texture variants, the `custom_trains` JSON object should be added to `mtr
 | `base_train_type` | String (train ID) | The train model to apply the texture on | Required, see [the trains page](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) for a list of train identifiers |
 | `texture_id` | String (texture ID) | The [namespaced ID](https://minecraft.fandom.com/wiki/Namespaced_ID) of the texture file | Required |
 
-A full example is shown below.
+An example is shown below.
 
 ```
-"custom_trains": {
-  "my_custom_train": {
-    "name": "My Custom SP1900 Train",
-    "color": "FEC5E5",
-    "base_train_type": "sp1900"
-    "texture_id": "mtr:custom_directory/custom_sp1900.png"
+{
+  "custom_trains": {
+    "my_custom_train": {
+      "name": "My Custom SP1900 Train",
+      "color": "FEC5E5",
+      "base_train_type": "sp1900",
+      "texture_id": "mtr:custom_directory/custom_sp1900.png"
+    }
   }
 }
 ```
@@ -48,17 +50,19 @@ To add new [railway signs](https://github.com/jonafanho/Minecraft-Transit-Railwa
 | `small` | Boolean | If `true`, the image will be rendered with a margin around it | Optional |
 | `background_color` | String (colour hex code) | The colour for the backgound | Optional, defaults to the colour black if none specified |
 
-A full example is shown below.
+An example is shown below.
 
 ```
-"custom_signs": {
-  "my_custom_sign": {
-    "texture_id": "mtr:custom_directory/custom_sign.png",
-    "flip_texture": false,
-    "custom_text": "你好|Hello",
-    "flip_custom_text": false,
-    "small": true,
-    "background_color": "1167B1"
+{
+  "custom_signs": {
+    "my_custom_sign": {
+      "texture_id": "mtr:custom_directory/custom_sign.png",
+      "flip_texture": false,
+      "custom_text": "你好|Hello",
+      "flip_custom_text": false,
+      "small": true,
+      "background_color": "1167B1"
+    }
   }
 }
 ```
@@ -68,3 +72,5 @@ A full example is shown below.
 Use a [JSON validator](https://jsonlint.com/) to check for any syntax errors of the JSON files.
 
 The resource pack (zip file) can be installed either clientside or as a server resource pack. If installed as a server resource pack, all players joining the server will be able to see the new additions after accepting the server resource pack.
+
+[Download the example resource pack](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/examples/MTR%20Custom%20Resources.zip?raw=true) to see a full example and to test out the functionality.
