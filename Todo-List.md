@@ -2,26 +2,24 @@ This page contains a list of things that I'm working on. They will be included i
 
 # Features
 
-- [X] Sounds
 - [ ] More trains
-- [X] A train (TCL and AEL)
+- [ ] East Rail MLR train
 - [ ] Mini Light Rail train
 - [ ] Rubbish bins from the old versions of the MTR mod
-- [X] More types of platform screen doors, like [this one](https://upload.wikimedia.org/wikipedia/commons/5/5c/MTR_Hong_Kong_platform_screen_doors.jpg)
 - [ ] Pre PSD/APG platform route signs
 - [ ] Render bogies
 - [ ] Auto generated system map
 - [ ] Lift
 - [ ] Calligraphy station names
 - [ ] Redstone powered PSD/APG
-- [ ] Tools to speed convert PSD/APG
-- [ ] Better door animations (like the light rail)
-- [X] Ticket barriers
 - [ ] Station colour stairs
 - [ ] First train / last train sign
 - [ ] Configurable exit letters and text
+- [ ] Depots (requires changing up some of the route and scheduling mechanics)
+- [ ] Update the [todo list](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Todo-List)
 
 # Bug Fixes
 
+- [ ] Slow packet sending and buggy client behaviour for connecting and removing rails
 - [ ] Weird behaviour when placing multi-block structures (PSD/APG, station name) in protected spawn chunks when not OP on a server
 - [ ] Translucent rendering for trains hide other cars
