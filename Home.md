@@ -8,7 +8,7 @@ Please report any issues or bugs that you find; that would be greatly appreciate
 
 ## Getting Started
 
-[This tutorial](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Getting-Started) will walk through the basic steps for setting up your very first railway.
+[This video playlist](https://www.youtube.com/playlist?list=PLp0jZgheSlXv_vjilwnbrOtdbmgvz1VkC) will walk through the basic steps for setting up your very first railway.
 
 ## Downloads and Installation
 
