@@ -1,5 +1,3 @@
-> This page documents an update currently being worked on (version 3.0.0-beta-7).
-
 User-created content can be added to the Minecraft Transit Railway mod via resource packs. Currently, players can add the following:
 
 * Texture variants for existing [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains)
