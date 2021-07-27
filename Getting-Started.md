@@ -2,6 +2,8 @@
 
 The 3.0 release of _Minecraft Transit Railway_ has reimagined the concept of Minecraft train systems. Rather than using the traditional [minecart](https://minecraft.gamepedia.com/Minecart), a central dashboard system controls where trains are at all times. Lagging entities, inactive trains inside unloaded chunks, and overloaded servers are now problems of the past.
 
+> The text tutorial below is outdated. Please see [this playlist for updated video tutorials](https://www.youtube.com/playlist?list=PLp0jZgheSlXv_vjilwnbrOtdbmgvz1VkC).
+
 # What's New
 
 The [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item is the central part of the mod. Stations and routes can be added, moved, and deleted, and [trains](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Trains) everywhere in the world can be tracked.
