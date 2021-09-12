@@ -4,11 +4,11 @@ _Minecraft Transit Railway_ is a [Minecraft mod](https://minecraft.gamepedia.com
 
 This mod is now available for Fabric 1.16, 1.17, and 1.18 as a public beta. Enjoy :)
 
-Please report any issues or bugs that you find; that would be greatly appreciated! Refer to the [todo list](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Todo-List) to see currently known issues.
+Please report any issues or bugs that you find; that would be greatly appreciated! Refer to the [GitHub issues tab](https://github.com/jonafanho/Minecraft-Transit-Railway/issues) or the [todo list](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Todo-List) to see currently known issues.
 
 ## Getting Started
 
-[This video playlist](https://www.youtube.com/playlist?list=PLp0jZgheSlXv_vjilwnbrOtdbmgvz1VkC) will walk through the basic steps for setting up your very first railway.
+This [text tutorial](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Getting-Started) or [video playlist](https://www.youtube.com/playlist?list=PLp0jZgheSlXv_vjilwnbrOtdbmgvz1VkC) will walk you through the basic steps for setting up your very first railway.
 
 ## Downloads and Installation
 
