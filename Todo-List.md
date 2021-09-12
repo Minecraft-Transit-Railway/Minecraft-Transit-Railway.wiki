@@ -3,9 +3,6 @@ This page contains a list of things that I'm working on. They will be included i
 # Features
 
 - [ ] More trains
-- [ ] East Rail MLR train
-- [ ] Mini Light Rail train
-- [ ] Rubbish bins from the old versions of the MTR mod
 - [ ] Pre PSD/APG platform route signs
 - [ ] Render bogies
 - [ ] Auto generated system map
