@@ -1,4 +1,8 @@
-The platform block marks the edge of the platform. A bright yellow line warns passengers not to stand too close to the railway tracks.
+The platform block marks the edge of the platform. There are three types of platform blocks available:
+
+* Hong Kong
+* North America (Type 1)
+* North America (Type 2)
 
 # Obtaining
 
@@ -10,7 +14,9 @@ Platform blocks require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to 
 
 | Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- | --- |
-| Platform Block | [Stone Bricks](https://minecraft.gamepedia.com/Stone_Bricks) + [Yellow Dye](https://minecraft.gamepedia.com/Yellow_Dye) + [White Dye](https://minecraft.gamepedia.com/White_Dye)<br><br>_Shapeless Recipe_ | ![Platform Block Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/platform.png) |
+| Platform Block (Hong Kong) | [Stone Bricks](https://minecraft.gamepedia.com/Stone_Bricks) + [Yellow Dye](https://minecraft.gamepedia.com/Yellow_Dye) + [White Dye](https://minecraft.gamepedia.com/White_Dye)<br><br>_Shapeless Recipe_ | ![Hong Kong Platform Block Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/platform_1.png) |
+| Platform Block (North America, Type 1) | [Stone Bricks](https://minecraft.gamepedia.com/Stone_Bricks) + [Yellow Dye](https://minecraft.gamepedia.com/Yellow_Dye)<br><br>_Shapeless Recipe_ | ![North America Type 2 Platform Block Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/platform_2.png) |
+| Platform Block (North America, Type 2) | [Stone Bricks](https://minecraft.gamepedia.com/Stone_Bricks) + [Black Dye](https://minecraft.gamepedia.com/Black_Dye)<br><br>_Shapeless Recipe_ | ![North America Type 2 Platform Block Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/platform_3.png) |
 
 # Usage
 
