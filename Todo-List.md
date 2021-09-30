@@ -5,7 +5,6 @@ This page contains a list of things that I'm working on. They will be included i
 - [ ] More trains
 - [ ] Pre PSD/APG platform route signs
 - [ ] Render bogies
-- [ ] Auto generated system map
 - [ ] Lift
 - [ ] Calligraphy station names
 - [ ] Redstone powered PSD/APG
