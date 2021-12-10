@@ -61,6 +61,8 @@ The rail remover works just like the rail connectors, except that it is used to 
 1. Right click on one of the rail nodes with the rail remover. The rail remover item should start flashing in the inventory.
 1. Right click on the other rail node with the same rail remover item. An existing rail connecting the two nodes will be removed.
 
+Note that existing coloured signal blocks will be removed.
+
 ## Valid Rail Configurations
 
 The following table shows the possible configurations for two rail nodes to be connected.
