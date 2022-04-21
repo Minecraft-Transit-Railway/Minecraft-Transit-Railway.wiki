@@ -65,3 +65,7 @@ The arrow indicates the direction of travel of incoming [trains](https://github.
 The circle consists of the colours of routes that enter the platform. In the centre of the circle, the platform number is shown. The platform number can be changed in the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard).
 
 Finally, the text lists the destinations of all routes that enter the platform. By default, the first line supports CJK characters and the following lines do not. This can be changed by editing the [language file](https://minecraft.gamepedia.com/Language).
+
+## Standalone Route Map
+
+The top part of the platform screen doors can be converted into a standalone block. Simply right click the top part with [shears](https://minecraft.gamepedia.com/Shears) and break the glass and door sections below.
