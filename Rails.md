@@ -6,7 +6,7 @@ There are two parts for rail creation: the rail node and the rail connector item
 
 ## Breaking
 
-Rail nodes require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to be mined, in which case it drops itself. When mined without a pickaxe, it drops nothing. It has a [hardness](https://minecraft.gamepedia.com/Breaking#Blocks_by_hardness) of 2.
+Rail and boat nodes require a [pickaxe](https://minecraft.gamepedia.com/Pickaxe) to be mined, in which case it drops itself. When mined without a pickaxe, it drops nothing. It has a [hardness](https://minecraft.gamepedia.com/Breaking#Blocks_by_hardness) of 2.
 
 Rail connectors and the rail remover can only be obtained by crafting.
 
@@ -14,7 +14,8 @@ Rail connectors and the rail remover can only be obtained by crafting.
 
 | Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- | --- |
-| Rail Node | [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot) + [Iron Block](https://minecraft.gamepedia.com/Block_of_Iron) + [Log](https://minecraft.gamepedia.com/Log)<br><br>_Shaped Recipe_ | ![Rail Node Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail.png) |
+| Rail Node | [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot) + [Iron Block](https://minecraft.gamepedia.com/Block_of_Iron) + [Log](https://minecraft.gamepedia.com/Log)<br><br>_Shaped Recipe_ | ![Rail Node Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_node.png) |
+| Boat Node | [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot) + [Iron Block](https://minecraft.gamepedia.com/Block_of_Iron) + [Log](https://minecraft.gamepedia.com/Log)<br><br>_Shaped Recipe_ | ![Boat Node Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/boat_node.png) |
 | Rail Connector (Wooden) | [Log](https://minecraft.gamepedia.com/Log) + [Rail](https://minecraft.gamepedia.com/Rail) + [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)<br><br>_Shaped Recipe_ | ![Rail Connector (Wooden) Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_connector_1_wooden.png) |
 | Rail Connector (Stone) | [Stone](https://minecraft.gamepedia.com/Stone) + [Rail](https://minecraft.gamepedia.com/Rail) + [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)<br><br>_Shaped Recipe_ | ![Rail Connector (Stone) Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_connector_2_stone.png) |
 | Rail Connector (Iron) | [Iron Block](https://minecraft.gamepedia.com/Block_of_Iron) + [Rail](https://minecraft.gamepedia.com/Rail) + [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)<br><br>_Shaped Recipe_ | ![Rail Connector (Iron) Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/rail_connector_3_iron.png) |
@@ -26,12 +27,12 @@ Rail connectors and the rail remover can only be obtained by crafting.
 
 # Usage
 
-The rail node is a block that is used to mark where a section of rail starts and ends. The rail connector item is used to create the actual rail between two nodes.
+The rail and boat node is a block that is used to mark where a section of rail starts and ends. The rail connector item is used to create the actual rail between two nodes.
 
-1. Place down a rail node in the world.
-1. Place down another rail node in the world, at least several blocks away from the first one.
-1. Right click on one of the rail nodes with any of the rail connector items. The rail connector item should start flashing in the inventory.
-1. Right click on the other rail node with the same rail connector item. If the nodes are oriented logically, they will be joined. See the [Valid Rail Configurations](#valid-rail-configurations) section for more information.
+1. Place down a rail node in the world. Boat nodes can only be placed on top of fluids.
+1. Place down another node in the world, at least several blocks away from the first one.
+1. Right click on one of the nodes with any of the rail connector items. The rail connector item should start flashing in the inventory.
+1. Right click on the other node with the same rail connector item. If the nodes are oriented logically, they will be joined. See the [Valid Rail Configurations](#valid-rail-configurations) section for more information. Different node types cannot be connected to each other.
 
 ## Types of Rail Connectors
 
@@ -47,11 +48,11 @@ Each of the rail connector items serve a different purpose.
 | Diamond | Sets a passing train's speed to 300 km/h |
 | Platform | <li>Creates a platform (visible on the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard))<li>Slows a passing train to a stop if the train is set to stop at the platform |
 
-Each rail node can have multiple rail types (except for the platform rail type) connected to it. Only one platform rail may be connected to each rail node.
+Each node can have multiple rail types (except for the platform and siding rail type) connected to it. Only one platform or siding rail may be connected to each node.
 
 If a rail connector is used over an existing section of rail, its type will be replaced with the type of the new rail connector. For example, using an iron rail connector over two rail nodes already connected with a stone rail connector will overwrite it, creating an iron rail of exactly the same shape.
 
-If a rail node is destroyed, all rails connecting to that node will be removed as well.
+If a node is destroyed, all rails connecting to that node will be removed as well.
 
 ## Rail Remover
 
