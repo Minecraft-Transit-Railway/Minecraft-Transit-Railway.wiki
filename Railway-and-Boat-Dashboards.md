@@ -7,7 +7,7 @@ The Railway Dashboard and Boat Dashboard is required to set up stations and rout
 | Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- | --- |
 | Railway Dashboard | [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot) + [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust) + [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane) + [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust)<br><br>_Shaped Recipe_ | ![Railway Dashboard Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/railway_dashboard.png) |
-| Boat Dashboard | [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot) + [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust) + [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane) + [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust)<br><br>_Shaped Recipe_ | ![Boat Dashboard Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/boat_dashboard.png) |
+| Boat Dashboard | [Planks](https://minecraft.gamepedia.com/Planks) + [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust) + [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane) + [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust)<br><br>_Shaped Recipe_ | ![Boat Dashboard Crafting Recipe](https://github.com/jonafanho/Minecraft-Transit-Railway/blob/master/images/recipes/boat_dashboard.png) |
 
 # Usage
 
