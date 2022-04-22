@@ -2,7 +2,7 @@
 
 _Minecraft Transit Railway_ is a [Minecraft mod](https://minecraft.gamepedia.com/Mods) based on Hong Kong's MTR, the London Underground, and the New York Subway. It adds trains into the game along with other miscellaneous blocks and items. With this mod, it is possible to build a fully functional railway system in your world!
 
-This mod is now available for Fabric and Forge for 1.16.5, 1.17.1, and 1.18 as a public beta. Enjoy :)
+This mod is now available for Fabric and Forge for 1.16.5, 1.17.1, 1.18.1, and 1.18.2. Enjoy :)
 
 Please report any issues or bugs that you find; that would be greatly appreciated! Refer to the [GitHub issues tab](https://github.com/jonafanho/Minecraft-Transit-Railway/issues) or the [todo list](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Todo-List) to see currently known issues.
 
