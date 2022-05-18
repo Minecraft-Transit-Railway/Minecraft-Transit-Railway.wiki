@@ -46,7 +46,7 @@ Each of the rail connector items serve a different purpose.
 | Obsidian | Sets a passing train's speed to 120 km/h |
 | Blaze | Sets a passing train's speed to 160 km/h |
 | Diamond | Sets a passing train's speed to 300 km/h |
-| Platform | <li>Creates a platform (visible on the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard))<li>Slows a passing train to a stop if the train is set to stop at the platform |
+| Platform | <li>Creates a platform (visible on [dashboards](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboards))<li>Slows a passing train to a stop if the train is set to stop at the platform |
 
 Each node can have multiple rail types (except for the platform and siding rail type) connected to it. Only one platform or siding rail may be connected to each node.
 
