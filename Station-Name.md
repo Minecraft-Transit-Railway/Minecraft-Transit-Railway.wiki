@@ -17,7 +17,7 @@ Each of the station name variants require a [pickaxe](https://minecraft.gamepedi
 
 # Usage
 
-When any of the station name blocks are placed within a defined station area, they will display the station name. Stations areas are defined with the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard). When right clicked with a brush, the colour of the text and/or the style of the block will change.
+When any of the station name blocks are placed within a defined station area, they will display the station name. Stations areas are defined with any [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboards). When right clicked with a brush, the colour of the text and/or the style of the block will change.
 
 The station name (wall), station name (tall wall), and station name (entrance) blocks are meant to be placed on the sides of other blocks. The station name (tall block) is freestanding.
 
