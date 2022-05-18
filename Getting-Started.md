@@ -2,7 +2,7 @@
 
 The 3.0 release of _Minecraft Transit Railway_ has reimagined the concept of Minecraft train systems. Rather than using the traditional [minecart](https://minecraft.gamepedia.com/Minecart), a central dashboard system controls where trains are at all times. Lagging entities, inactive trains inside unloaded chunks, and overloaded servers are now problems of the past.
 
-The [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item is the central part of the mod. Stations, routes, and depots can be added, moved, and deleted.
+The [dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboards) items are the central parts of the mod. Stations, routes, and depots can be added, moved, and deleted.
 
 Trains are no longer entities or "retextured minecarts". Instead, they are part of the world data, with each train's position simulated on every server tick. This avoids a lot of unnecessary entity position, velocity, and collision calculations, and can move trains even outside of currently loaded chunks. This also means that train-spawning items no longer exist, as trains now run according to user-created schedules. As of version 3.0.0-beta-5 of the mod, trains no longer use vanilla Minecraft rails.
 
@@ -35,7 +35,7 @@ A platform is a section of track where trains can stop to pick up passengers.
 
 A station is a rectangular area marked in the world. Each station should completely cover one or more platforms.
 
-1. Obtain the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item and right click to open it.
+1. Obtain the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboards) item and right click to open it.
    * The menu on the left has three tabs: `Stations`, `Routes`, and `Depots`.
       * The `Stations` tab is selected by default.
    * The map on the right shows the current world.
@@ -79,7 +79,7 @@ A siding is a section of track where trains can spawn from, and a depot provides
 1. Create a siding rail by following the steps above (outlined in the [Creating a Rail](#creating-a-rail) section) while using the siding rail connector item.
 1. Using any of the other rail connector items (not the platform or siding rail connector items), connect the siding to the first platform of the route.
 1. Connect the siding again to the last platform of the route.
-1. Obtain the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Railway-Dashboard) item and right click to open it.
+1. Obtain the [railway dashboard](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Dashboards) item and right click to open it.
 1. On the `Depots` tab, click on the button at the bottom called `Add Depot`.
 1. Draw a depot area over the siding and type a name into the text box. This process will be very similar to how the stations were created.
 
