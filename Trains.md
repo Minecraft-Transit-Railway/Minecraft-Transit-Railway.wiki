@@ -44,6 +44,8 @@ There are currently eight different train types in the mod.
 | R211T | ![#D5D5D5](https://via.placeholder.com/16/D5D5D5/000000?text=+) #D5D5D5 | 19<br>9 (Mini) | `r211t`<br>`r211t_mini` | This is modelled after the New York Subway [R211](https://en.wikipedia.org/wiki/R211_(New_York_City_Subway_car)) subway cars manufactured by Kawasaki with walkthrough gangways. |
 | Class 802 (GWR) | ![#021E15](https://via.placeholder.com/16/021E15/000000?text=+) #021E15 | 24<br>18 (Mini) | `class_802_gwr`<br>`class_802_gwr_mini` | This is modelled after the [British Rail Class 802](https://en.wikipedia.org/wiki/British_Rail_Class_802) with the Great Western Railway livery manufactured by Hitachi Rail. |
 | Class 802 (TPE) | ![#00A6E6](https://via.placeholder.com/16/00A6E6/000000?text=+) #00A6E6 | 24<br>18 (Mini) | `class_802_tpe`<br>`class_802_tpe_mini` | This is modelled after the [British Rail Class 802](https://en.wikipedia.org/wiki/British_Rail_Class_802) with the TransPennine Express livery manufactured by Hitachi Rail. |
+| MPL 85 | ![#EF7011](https://via.placeholder.com/16/EF7011/000000?text=+) #EF7011 | 21 | `class_802_tpe`<br>`class_802_tpe_mini` | This is modelled after the [MPL 85](https://en.wikipedia.org/wiki/MPL_85) with the refurbished livery manufactured by Alstom. |
+| BR 423 | ![#E3010F](https://via.placeholder.com/16/E3010F/000000?text=+) #E3010F | 15 | `br_423` | This is modelled after the [Deutsche Bahn Class 423](https://en.wikipedia.org/wiki/DBAG_Class_423) manufactured by Adtranz/Bombardier. |
 | Minecart | ![#666666](https://via.placeholder.com/16/666666/000000?text=+) #666666 | 1 | `minecart` | Although they look visually similar, these are different from Minecraft [minecarts](https://minecraft.gamepedia.com/Minecart). |
 
 # Behaviour
