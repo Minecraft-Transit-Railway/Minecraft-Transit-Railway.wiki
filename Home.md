@@ -4,7 +4,7 @@ _Minecraft Transit Railway_ is a [Minecraft mod](https://minecraft.gamepedia.com
 
 This mod is now available for Fabric and Forge for 1.16.5, 1.17.1, 1.18.1, and 1.18.2. Enjoy :)
 
-Please report any issues or bugs that you find; that would be greatly appreciated! Refer to the [GitHub issues tab](https://github.com/jonafanho/Minecraft-Transit-Railway/issues) or the [todo list](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki/Todo-List) to see currently known issues.
+Please report any issues or bugs that you find; that would be greatly appreciated! Refer to the [GitHub issues tab](https://github.com/jonafanho/Minecraft-Transit-Railway/issues) or the [todo list](https://github.com/orgs/Minecraft-Transit-Railway/projects/1) to see currently known issues.
 
 ## Getting Started
 
