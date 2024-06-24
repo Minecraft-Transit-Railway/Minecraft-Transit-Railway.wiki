@@ -12,7 +12,7 @@ This [text tutorial](https://github.com/jonafanho/Minecraft-Transit-Railway/wiki
 
 ## Downloads and Installation
 
-Head over to the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/minecraft-transit-railway) to download the mod or to see the project information.
+Head over to the [Modrinth page](https://modrinth.com/mod/minecraft-transit-railway) to download the mod or to see the project information.
 
 ## License
 
